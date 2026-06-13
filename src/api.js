@@ -1,4 +1,4 @@
-const API_BASE_URL = 'http://localhost:5000/api';
+const API_BASE_URL = 'https://deskguard-backend-ejza.onrender.com';
 
 async function request(path, options = {}) {
   const url = `${API_BASE_URL}${path}`;
